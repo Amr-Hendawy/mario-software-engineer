@@ -1,0 +1,3 @@
+- Task 1 ==> There is an optimized version of standard Deviation Flowchart look for it and optimized it
+- Task 2 ==> Write standard devaition with your prefered language ==> 
+- Task 3 ==> Write correlation coefficient (algorithm - Flowchart - code)
