@@ -1,0 +1,15 @@
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\bin\Debug\net10.0\02_trapezoid_area.exe
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\bin\Debug\net10.0\02_trapezoid_area.deps.json
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\bin\Debug\net10.0\02_trapezoid_area.runtimeconfig.json
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\bin\Debug\net10.0\02_trapezoid_area.dll
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\bin\Debug\net10.0\02_trapezoid_area.pdb
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.GeneratedMSBuildEditorConfig.editorconfig
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.AssemblyInfoInputs.cache
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.AssemblyInfo.cs
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.csproj.CoreCompileInputs.cache
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.sourcelink.json
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.dll
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\refint\02_trapezoid_area.dll
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.pdb
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\02_trapezoid_area.genruntimeconfig.cache
+E:\Repos\mario-software-engineer\algorithms\02_trapezoid_area\obj\Debug\net10.0\ref\02_trapezoid_area.dll

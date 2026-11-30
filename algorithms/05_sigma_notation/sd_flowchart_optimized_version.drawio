@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="TPKIHZZm7X2rhh_70zAc" name="Page-1">
-        <mxGraphModel dx="576" dy="378" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="365" dy="270" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -113,7 +113,7 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="XfYr1zXPRG2jqKOYAnHV-27" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="i &amp;lt; x.length&lt;div&gt;OR&lt;/div&gt;&lt;div&gt;i &amp;lt; n&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="120" width="140" x="329" y="741" as="geometry"/>
+                    <mxGeometry height="120" width="140" x="330" y="741" as="geometry"/>
                 </mxCell>
                 <mxCell id="XfYr1zXPRG2jqKOYAnHV-28" edge="1" parent="1" source="XfYr1zXPRG2jqKOYAnHV-32" style="edgeStyle=none;html=1;exitX=0.583;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="XfYr1zXPRG2jqKOYAnHV-27">
                     <mxGeometry relative="1" x="-0.5918" as="geometry">
