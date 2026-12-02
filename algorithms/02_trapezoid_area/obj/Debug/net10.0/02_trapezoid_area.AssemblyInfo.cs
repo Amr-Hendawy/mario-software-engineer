@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("02_trapezoid_area")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f8257f8d20ed8e07166e4ea0ba9be8b04fc586b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("02_trapezoid_area")]
 [assembly: System.Reflection.AssemblyTitleAttribute("02_trapezoid_area")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
