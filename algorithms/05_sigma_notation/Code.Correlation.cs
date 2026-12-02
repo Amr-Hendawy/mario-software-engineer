@@ -19,7 +19,7 @@ static void Main(string[] args)
        double Total_XX=0;
        double Total_YY=0;
      
-       double Total_X_squared;
+       double Total_X_Squared;
        double Total_y_Squared;
        double First_Denominator = 0;
 double Second_Denominator = 0;
@@ -34,7 +34,7 @@ double R;
             y[i]=double.Parse(Console.ReadLine());
             Total_xy+=x[i]*y[i];
             Total_X+=x[i];
-            Total_Y+=x[i];
+            Total_Y+=y[i];
             Total_XX+=x[i]*x[i];
             Total_YY+=y[i]*y[i];
        
@@ -44,10 +44,10 @@ double R;
             XY=Total_X*Total_Y;
           Numerator=FiristPart-XY;
           /*جزء المقام */
-               Total_X_squared=Total_X*Total_X;
-            Total_y_squared=Total_Y*Total_Y;
+               Total_X_Squared=Total_X*Total_X;
+            Total_y_Squared=Total_Y*Total_Y;
             
-                 First_Denominator=(n*Total_XX)-Total_X_squared;
+                 First_Denominator=(n*Total_XX)-Total_X_Squared;
         Second_Denominator=(n*Total_YY)-Total_y_Squared;
         Denominator=Math.Sqrt(First_Denominator*Second_Denominator);
         R=Numerator/Denominator;
